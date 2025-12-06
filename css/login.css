@@ -1,0 +1,220 @@
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Quicksand", sans-serif;
+      background-color: #f8f8f8;
+      color: #000000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: #ffffff;
+      border-bottom: 1px solid #000000;
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header2, .header4 {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .header3 {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+      opacity: 0.7;
+    }
+
+    .icon:hover {
+      opacity: 1;
+    }
+
+    .logo {
+      width: 80px;
+      height: auto;
+      cursor: pointer;
+    }
+    .auth-container {
+      max-width: 420px;
+      margin: 80px auto;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+      flex: 1;
+    }
+
+    .auth-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 700;
+    }
+
+    .auth-container .form-control {
+      border-radius: 6px;
+      font-family: "Quicksand", sans-serif;
+      border: 1px solid #ddd;
+      padding: 10px;
+    }
+
+    .auth-container .form-control:focus {
+      border-color: #000;
+      box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.1);
+    }
+
+    .toggle-text {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .toggle-text a {
+      color: #000;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .toggle-text a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-primary {
+      background-color: #000000;
+      border-color: #000000;
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background-color 0.3s;
+      font-family: "Quicksand", sans-serif;
+      font-size: 16px;
+    }
+
+    .btn-primary:hover {
+      background-color: #333333;
+      border-color: #333333;
+    }
+
+    .fade {
+      transition: opacity 0.4s ease;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Footer */
+    .footer {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      border-top: 1px solid rgba(0, 0, 0, 0.5);
+      background: #ffffff;
+      padding: 30px;
+      margin-top: auto;
+    }
+
+    .footer-section {
+      flex: 1;
+      padding: 0 20px;
+    }
+
+    .footer-section h3 {
+      font-size: 16px;
+      margin-bottom: 15px;
+      text-decoration: none;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-section ul li {
+      margin-bottom: 8px;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    .footer-section ul li a {
+      text-decoration: none;
+      color: #000000;
+      transition: color 0.2s ease;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    .footer-section ul li a:hover {
+      text-decoration: underline;
+      color: #333333;
+    }
+
+    .footer input[type="email"] {
+      padding: 8px;
+      width: 80%;
+      border: 1px solid #cccccc;
+      box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+      border-radius: 4px;
+      font-family: "Quicksand", sans-serif;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .social-icons img {
+      width: 35px;
+      height: 35px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      
+      .footer-section {
+        margin-bottom: 20px;
+        width: 100%;
+      }
+      
+      .auth-container {
+        margin: 40px 20px;
+        padding: 30px 20px;
+      }
+      
+      .header {
+        padding: 15px;
+      }
+    }
